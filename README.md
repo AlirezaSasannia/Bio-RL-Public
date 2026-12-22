@@ -8,7 +8,7 @@ simulator, the agents and global layers, the pre-registered experiment pipeline,
 pre-registrations.
 
 > **Note:** Certain manuscript files and full reproduction logs are temporarily withheld while the manuscript is
-> under review and will be fully released upon publication.
+> in preparation and will be fully released upon publication.
 
 ## Related repository
 
@@ -43,8 +43,8 @@ publication.
 
 ## Authors
 
-- **Amirreza Jahantab** 
 - **Alireza Sasannia**
+- **Amirreza Jahantab** 
 - **Aytan Dalfardi**
 
 See the commit history for individual contributions.
